@@ -29,8 +29,13 @@ it might tell you that you need to install dependencies, on ubuntu you're probab
 
     apt install **(look up current package name for wx python, its one of the gtk ones)**  
 
+the new version still in the testing phase can be run with;
+
+     python3 ~/Pigrow/scripts/gui/test/test_gui.py
 
 
 ## **Pigrow base installed on Raspberry Pi**
 
 Open the gui, go to system tab and press install pigrow. 
+
+I'm currently writing the new install process so will update this with full instructions when it's done.
