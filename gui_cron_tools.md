@@ -16,3 +16,16 @@ This can also be used with a named sensor by supplying the string as it appears 
 
     cron_pause.py script="log_sensor_module.py name=bmetemp" pause=true 
 
+## change_setting.py
+
+This is a tool for changing a setting in a key=value config file, useful for raising camera brightness at night for example, a typical cron line would be; 
+
+    30 7 * * * /home/pi/Pigrow/scripts/cron/change_setting.py conf=cam1_set.txt brightness=200
+
+This changes the setting 'brightness' in /home/<user>/Pigrow/config/cam1_set.txt to a value of 200.
+
+It's possible to add as many values to change as required;
+
+     change_setting.py conf=cam1_set.txt brightness=200 gain=4 color_balance=incandescent 
+
+
