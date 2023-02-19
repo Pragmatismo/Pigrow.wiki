@@ -34,6 +34,8 @@ To use a webcam plug it into the USB and it should automatically be detected, to
 
 this is a script which reads the camera config file and creates a command to run either UVCcapture or FSWebcam 
 
+[Using camcap.py](https://github.com/Pragmatismo/Pigrow/wiki/cam_camcap.py)
+
 ### motion
 
 This can be used with either a webcam or picam to detect motion and record timelapse. 
