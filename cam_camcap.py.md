@@ -9,8 +9,8 @@ The script camcap.py is designed to be called by cron at regular intervals to ta
 
 Specify the settings file created by the gui camera config tools.
 
- set=/home/<USERNAME>/Pigrow/config/camera_settings.txt
- set=camera_settings.txt
+    set=/home/<USERNAME>/Pigrow/config/camera_settings.txt
+    set=camera_settings.txt
 
 If none are supplied it will default to the above. 
 
