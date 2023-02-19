@@ -113,6 +113,17 @@ A more advanced system logging tool which captures more information, much of it 
 
 ### selflog_netspeed.py 
 
+A tool to create a log of internet speed using speedtest-cli 
+
+    sudo pip3 install speedtest-cli
+
+    Server ID
+    Sponsor
+    Server_Name
+    Distance
+    Ping
+    Download
+    Upload
 
 ### pi_eye_logger.py 
 
