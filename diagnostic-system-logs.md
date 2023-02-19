@@ -4,6 +4,8 @@ The tables below show what is captures and the command used to gather it, asking
 
 ### selflog.py
 
+    ~/Pigrow/scripts/cron/selflog.py
+
 This is the more basic system logging tool it captures; 
 
                      st = os.statvfs("./")
@@ -27,6 +29,8 @@ it also checks if 'reddit_setings_ear.py' and 'checkDHT.py' are running using pi
 log is saved to '/home/<USER>/Pigrow/logs/selflog.txt' currently there are no command line arguments for this script beside -h and --help. 
 
 ### selflog_adv.py 
+
+    ~/Pigrow/scripts/cron/selflog_adv.py
 
 A more advanced system logging tool which captures more information, much of it is superfluous but can be useful when testing new code and tools - the average user does not need this amount of data. 
 
@@ -113,6 +117,8 @@ A more advanced system logging tool which captures more information, much of it 
 
 ### selflog_netspeed.py 
 
+    ~/Pigrow/scripts/cron/selflog_netspeed.py
+
 A tool to create a log of internet speed using speedtest-cli 
 
     sudo pip3 install speedtest-cli
@@ -131,3 +137,32 @@ As this uses internet bandwidth it's not recommended to run this if unrequired, 
 
 ### pi_eye_logger.py 
 
+### selflog_benchmark.py
+
+    ~/Pigrow/scripts/build_test/selflog_benchmark.py
+
+This runs a series of benchmarking tests which can be compared to other boards to check performance, in the future there will be a tool to automatically compare these with collected averages. 
+ 
+it performs the following tests; 
+
+    basic_counting            - count to 100000000
+    basic_doubling            - count down from 100000000
+    basic_halving             - i * 2 repeated 50000 times
+    basic_subtraction         - i / 2 halving from 100000000 repeated 50000 times
+    image_create_chess_25     - procedurally generate a 25000x25000 pixel chess board 
+    image_create_frame_set    - procedurally generate 500 colour fading images 
+    video_render_gif          - use MPV to create a 500 frame timelapse .gif using above images
+    video_render_mp4          - as above with .mp4
+
+the following are the metrics it measures between start and finish, note these will be affected by other processes running on the pi. 
+
+    change_disk_busy_time     - psutil.disk_io_counters(perdisk=False, nowrap=True)[8]
+    change_disk_read_bytes    - psutil.disk_io_counters(perdisk=False, nowrap=True)[2]
+    change_disk_read_time     - psutil.disk_io_counters(perdisk=False, nowrap=True)[4]
+    change_disk_write_bytes   - psutil.disk_io_counters(perdisk=False, nowrap=True)[3]
+    change_disk_write_time    - psutil.disk_io_counters(perdisk=False, nowrap=True)[5]
+    change_swap_in            - psutil.swap_memory()[4]
+    change_swap_out           - psutil.swap_memory()[5]
+    total_time                - the total time of all tests
+
+A log is created ~/Pigrow/log/selflog_benchmark.py 
