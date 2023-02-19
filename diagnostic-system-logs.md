@@ -4,6 +4,7 @@ The pigrow has scripts designed to log system performance and health, these are 
 
 This is the more basic system logging tool it captures; 
 
+                     st = os.statvfs("./")
      disk_total    - st.f_blocks * st.f_frsize
      disk_used     - (st.f_blocks - st.f_bfree) * st.f_frsize
      disk_free     - st.f_bavail * st.f_frsize
