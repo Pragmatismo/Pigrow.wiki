@@ -3,6 +3,10 @@
 
 The script camcap.py is designed to be called by cron at regular intervals to take a photo using a webcam. 
 
+This script will not take an image if more than 95% of the storage space is being used, this is to protect the rest of the system and allow normal operation to continue. 
+
+If it fails to create an image it will write an error to the error log. 
+
 ## Command Line
 
 ### settings_file
