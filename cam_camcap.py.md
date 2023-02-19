@@ -12,8 +12,23 @@ It uses one of two programs 'FSWebcam' and 'UVCcapture' which must be installed,
     sudo apt install fswebcam
     sudo apt install uvccapture
 
+## Setting up a camera to use camcap.py
 
-## Command Line
+Select the video source and capture tool in the gui to open the 
+
+![select capture tool](https://user-images.githubusercontent.com/7447727/219954351-9e92d438-2735-4844-86fc-45ec63744e81.png)
+
+FSwebcam is the recommended capture tool.
+
+## camcap.py Command Line
+
+camcap.py is a command line tool that's normally called by cron or the camera tab in the gui, a typical cron line to run it every five minuets is;
+
+    */5 * * * * /home/pi/Pigrow/scripts/cron/camcap.py set=camera_settings.txt 
+
+this can be set in the gui's cron tab by adding a new repeating job, selecting the cron folder and camcap.py then adding set=camera_settings.txt to the args field, a tool to do this automatically will be added soon.  
+
+See the cron section [not yet written] for information on pausing cron jobs, editing settings at set times and other cron features. 
 
 ### settings_file
 
