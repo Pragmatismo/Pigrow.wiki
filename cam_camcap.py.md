@@ -51,7 +51,9 @@ The settings file is created in the gui camera tab, it's a simple key=value list
 
 FSWebcam is able to set all the webcam specific commands which are unique to each model, the basic controls are fairly standard but do sometimes differ also each device has it's own selection of settings depending on it's capabilities - focus controls and etc. 
 
-When the webcam is connected to the raspberry pi the gui will be able to poll the webcam for a list of settings and use these to create the controls, how these controls work and the values used is likely to depend on your camera. 
+When the webcam is connected to the raspberry pi the gui will be able to poll the webcam for a list of settings and use these to create the controls, how these controls work and the values used is likely to depend on your camera. To make this list press the 'get opt list' button.
+
+![FSwebcam settings in pigrow gui](https://user-images.githubusercontent.com/7447727/219953907-ed64bbe4-5d44-48d7-afdb-dd0c7489cec5.jpg)
 
 When taking a photo with FSWebcam camcap.py creates a command string adding these in the format 
 
