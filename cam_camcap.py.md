@@ -18,7 +18,7 @@ If none are supplied it will default to the above.
 
 Set caps folder
 
-  caps=/home/<USERNAME>/Pigrow/caps/ 
+     caps=/home/<USERNAME>/Pigrow/caps/ 
 
 images will be stored here with the name cap_<TIMESTAMP>.jpg 
 
