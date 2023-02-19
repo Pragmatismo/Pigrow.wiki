@@ -117,6 +117,8 @@ A tool to create a log of internet speed using speedtest-cli
 
     sudo pip3 install speedtest-cli
 
+It collects several useful bits of information and saves them to /Pigrow/logs/netspeed_log.txt
+
     Server ID
     Sponsor
     Server_Name
@@ -124,6 +126,8 @@ A tool to create a log of internet speed using speedtest-cli
     Ping
     Download
     Upload
+
+As this uses internet bandwidth it's not recommended to run this if unrequired, to use it set it repeating as required. Depending on the level of information required every fifteen min, 3 hours, 12 hours or daily are good choices. 
 
 ### pi_eye_logger.py 
 
