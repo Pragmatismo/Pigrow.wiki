@@ -9,11 +9,14 @@ To use the camera to monitor a growspace a script is called using CRON at regula
 
 The GUI has a camera tab with tools to allow the user to control all the available options on a connected camera, this creates a config file in the ~/Pigrow/config folder which can then used by the camera capture script.  
 
+
+There are also a range of [Image Tools](https://github.com/Pragmatismo/Pigrow/wiki/image_tools) which are used with the output of any of the capture scripts. 
+
+# Capture Scripts
+
 ## _**Picam**_
 
 The raspberry pi's camera interface allows a wide range of camera modules to be connected, as the range has grown some of the newer models and 3rd party devices no longer work with the original software so newer versions have been made. 
-
-There are also a range of [Image Tools](https://github.com/Pragmatismo/Pigrow/wiki/image_tools) which are used with the output of any of the capture scripts. 
 
 ### picamcap 
  
