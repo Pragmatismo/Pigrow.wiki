@@ -29,3 +29,18 @@ It's possible to add as many values to change as required;
      change_setting.py conf=cam1_set.txt brightness=200 gain=4 color_balance=incandescent 
 
 
+## set_trigger_condition.py 
+
+Allows you to automatically change a trigger condition, this can be used to pause a trigger at set times for example disabling the fan at night.
+
+    30 7 * * * /home/pi/Pigrow/scripts/cron/set_trigger_condition.py name=fan_trigger set=pause
+    30 19 * * * /home/pi/Pigrow/scripts/cron/set_trigger_condition.py name=fan_trigger set=off
+
+This will stop the fan from triggering after 7:30 then turn the trigger back on at 19:30, it's important to set it to the off position rather than the on position when re-enabling as this will allow it to turn on if the threashold is exceeded. After pausing a second command to set the device to the desired state should also be used, for example turning the fan off. 
+
+    trigger_name   - the name of the trigger as set in the gui
+    set            - on, off, pause what the trigger status will be set to
+
+Internally this uses
+
+ pigrow_defs.set_condition(condition_name=trigger_name, trig_direction=set_direct, cooldown=cooldown)
