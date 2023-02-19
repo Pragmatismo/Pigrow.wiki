@@ -137,6 +137,8 @@ As this uses internet bandwidth it's not recommended to run this if unrequired, 
 
 ### pi_eye_logger.py 
 
+a tool for one pi to check another pi and log health data, soon going to be replaced with a better version. 
+
 ### selflog_benchmark.py
 
     ~/Pigrow/scripts/build_test/selflog_benchmark.py
