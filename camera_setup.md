@@ -13,6 +13,8 @@ The GUI has a camera tab with tools to allow the user to control all the availab
 
 The raspberry pi's camera interface allows a wide range of camera modules to be connected, as the range has grown some of the newer models and 3rd party devices no longer work with the original software so newer versions have been made. 
 
+There are also a range of [Image Tools](https://github.com/Pragmatismo/Pigrow/wiki/image_tools) which are used with the output of any of the capture scripts. 
+
 ### picamcap 
  
 This is the original pi camera capture script for the pigrow which uses the python module picam to capture and save an image
