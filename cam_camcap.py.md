@@ -7,6 +7,12 @@ This script will not take an image if more than 95% of the storage space is bein
 
 If it fails to create an image it will write an error to the error log. 
 
+It uses one of two programs 'FSWebcam' and 'UVCcapture' which must be installed, this can be done via the pigrow install dialogue in the gui system tab or with the commands;  
+
+    sudo apt install fswebcam
+    sudo apt install uvccapture
+
+
 ## Command Line
 
 ### settings_file
