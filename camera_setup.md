@@ -26,7 +26,7 @@ This works with newer cameras such as the arducam autofocus, it reads the config
 this is a slightly more complex tool used to configure motion which is a camera tool used to detect movement while also being able to capture timelapse images
 
 
-## _**Webcam**_ 
+## _**USB Webcam**_ 
 
 To use a webcam plug it into the USB and it should automatically be detected, to configure it go into the gui camera tab and select 
 
