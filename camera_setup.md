@@ -22,6 +22,8 @@ The raspberry pi's camera interface allows a wide range of camera modules to be 
  
 This is the original pi camera capture script for the pigrow which uses the python module picam to capture and save an image
 
+[picamcap.py](https://github.com/Pragmatismo/Pigrow/wiki/cam_picamcap)
+
 ### libcamera 
 
 This works with newer cameras such as the arducam autofocus, it reads the config file and creates a command which calls the program libcamera with the appropriate options.
