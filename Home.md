@@ -8,6 +8,8 @@ The Pigrow is an open source growbox control suite, it comprises of various tool
 
 **[Install](https://github.com/Pragmatismo/Pigrow/wiki/Install)**
 
+**[Basic Operation Principles ](https://github.com/Pragmatismo/Pigrow/wiki/operation)**
+
 **[Setting up a Camera](https://github.com/Pragmatismo/Pigrow/wiki/camera_setup)**
 
 
