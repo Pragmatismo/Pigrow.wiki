@@ -22,7 +22,7 @@ The raspberry pi's camera interface allows a wide range of camera modules to be 
  
 This is the original pi camera capture script for the pigrow which uses the python module picam to capture and save an image
 
-[picamcap.py](https://github.com/Pragmatismo/Pigrow/wiki/cam_picamcap)
+[using picamcap.py](https://github.com/Pragmatismo/Pigrow/wiki/cam_picamcap)
 
 ### libcamera 
 
