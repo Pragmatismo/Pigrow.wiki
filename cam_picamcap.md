@@ -27,12 +27,12 @@ specify which settings file to use;
 
 The folder to save captured images
 
-    set=/home/<USERNAME>/Pigrow/caps/
+    caps=/home/<USERNAME>/Pigrow/caps/
 
 ### filename 
 
 set a full path and filename to output the image to
 
-    set=/home/<USERNAME>/images/testimage.jpg 
+    filename=/home/<USERNAME>/images/testimage.jpg 
 
  
