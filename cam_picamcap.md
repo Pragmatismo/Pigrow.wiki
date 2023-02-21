@@ -1,6 +1,6 @@
 # picamcap.py
 
-This is a tool that uses the python module picamera to take a photo using a camera attached to the raspberry pi's CSI port (the ribbon cable), it loads settings from a config file created in the pigrow gui, takes an image and saves to the given folder with the name cap_<TIMESTAMP>.jpg  
+This is a tool that uses the python module picamera to take a photo using a camera attached to the raspberry pi's CSI port (the ribbon cable), it loads settings from a config file created in the pigrow gui, takes an image and saves to the given folder with the name cap_\<TIMESTAMP>.jpg  
 
 - this script currently doesn't write to the error log.
 
