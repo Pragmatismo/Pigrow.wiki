@@ -1,0 +1,39 @@
+### How the Pigrow Functions 
+
+The pigrow is a series of small scripts which run on the raspberry pi, these are mostly run by cron at set times or triggered when sensor values change, buttons are pushed and they can be run remotely via the gui, phoneapp, or similar. 
+
+## Config File
+
+pigrow_config.txt is the main config file used by the pigrow software, this includes the locations and configuration of all the sensors and devices the pigrow is controlling as well as information required by the pigrow system itself.
+
+### Pigrow information
+
+The name of the pigrow used for identification when connecting with the gui
+
+    box_name=<pigrow name>
+
+when connecting with the gui it will set the local folder used to store files downloaded from the pigrow to /frompigrow/<box_name>/ 
+
+
+## Sensor operation 
+
+To use a sensor it must first be configured using the GUI, the dependencies must be installed then simply select it from the list in the sensors tab and press add, each sensor has it's own guide that can be viewed in the add sensor dialogue box of the gui or found in the resources/guides section of the repository. 
+
+This information is saved to the pigrow config file, a typical sensor will look like this; 
+
+    sensor_bmetemp_type=bme280new
+    sensor_bmetemp_log=/home/pi/Pigrow/logs/bme280new_log.txt
+    sensor_bmetemp_loc=0x76
+
+The sensor is named 'bmetemp' which is how it will show up in the GUI, it's type is a bme280new which means will use sensor_bme280new.py found in the sensor modules folder, on running it will append a line to the log 'bme280_new.txt' in the pigrow logs folder and it's location on the i2c bridge is at 0x76. 
+   
+-_Other sensors may also require extra information, this will be covered in the associated sensor module documentation. _
+
+Once the sensor is set up and it's details saved to the config it can be called to write a log entry using the command 
+
+    /home/<USERNAME>/Pigrow/scripts/sensors/log_sensor_module.py name=bmetemp
+
+The add sensor dialogue box will create a repeating cron job which calls this sensor at the set interval to create a log of all the recorded values. This can be used to create graphs and to control triggers to send alerts or activate devices. 
+
+## relay control 
+
