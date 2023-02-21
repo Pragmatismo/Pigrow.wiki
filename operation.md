@@ -27,7 +27,7 @@ This information is saved to the pigrow config file, a typical sensor will look 
 
 The sensor is named 'bmetemp' which is how it will show up in the GUI, it's type is a bme280new which means will use sensor_bme280new.py found in the sensor modules folder, on running it will append a line to the log 'bme280_new.txt' in the pigrow logs folder and it's location on the i2c bridge is at 0x76. 
    
--_Other sensors may also require extra information, this will be covered in the associated sensor module documentation. _
+- _Other sensors may also require extra information, this will be covered in the associated sensor module documentation. _
 
 Once the sensor is set up and it's details saved to the config it can be called to write a log entry using the command 
 
