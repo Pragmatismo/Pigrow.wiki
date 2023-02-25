@@ -7,6 +7,10 @@ Info modules    - these read current system information, logs, or folders and gi
 
 Graphs modules  - take data read from the logs and use it to create various types of graphs which can show the information in various ways such as simple line graphs of the values, rate of change, with day-night (or lamp on/off) changes overlaid, etc. 
 
+[Graph Module Function](https://github.com/Pragmatismo/Pigrow/wiki/graphmodules)
+list of graph modules 
+
+
 Datawalls     - these are .png images constructed with the output of datawalls and graph modules or through their own processing of logs to create a visual display of important information in an easy to view and understand display. 
 
 All three are designed to be simple for users to create and share their own modules, see the guide about creating your own for detailed instructions on how to code your own 
