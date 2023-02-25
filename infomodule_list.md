@@ -21,9 +21,11 @@ info_i2c.py
 
 info_video.py
 
-info_os_version.py
+    info_os_version.py
+The version of the Operating System currently installed 
 
-info_datetime.py
+    info_datetime.py 
+The current date and time on the Raspberry Pi 
 
 info_1wire.py
 
