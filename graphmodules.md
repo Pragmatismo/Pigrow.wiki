@@ -16,7 +16,8 @@ make_graph(list_of_datasets,
            size_h="", size_v="",  
            extra={})
 
-This will be imported by either the gui or the make graph script on the pi, must be handed a list_of_datasets including a list of datetimes and values for each dataset to be graphed, currently they also require keys but this will be altered - for example [[dates, temp_values, keys], [dates, humid_values_keys]] 
+This will be imported by either the gui or the make graph script on the pi, must be handed a list_of_datasets including a list of datetimes and values for each dataset to be graphed, currently they also require keys but this will be altered - for example 
+       [ [dates, temp_values, keys], [dates, humid_values_keys] ] 
 
 graph_path is also required and is the output path of the finished graph.    
 
