@@ -35,6 +35,8 @@ info_power_warnings.py
 
 info_check_system.py
 
+info_syslog_cron.py
+
 
 ### Pigrow Information 
 
