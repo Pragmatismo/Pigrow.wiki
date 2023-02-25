@@ -35,5 +35,27 @@ Once the sensor is set up and it's details saved to the config it can be called 
 
 The add sensor dialogue box will create a repeating cron job which calls this sensor at the set interval to create a log of all the recorded values. This can be used to create graphs and to control triggers to send alerts or activate devices. 
 
-## relay control 
+## device control
 
+There are various ways of control devices with the pigrow, the most common is simple relay control where the raspberry pi triggers a relay to turn on or off a device like a lamp, heater, or humidifier. 
+
+It's also possible to control motors using H-bridge control, hardware and software PWM, or through external module which can be useful when controlling switches, pumps, window opening, or etc.
+
+### Relays 
+
+### pulse speed
+
+
+### Hardware PWM (Pulse Width Modulation)
+
+## External Modules for power control 
+
+### hbridge
+### stepper motors
+### pca9685 (modular PWM)
+ 
+ 
+
+## triggering events from sensor readings 
+
+These read the log and look for changes that take things above a set value, for example the temperature rising above 25 C might be used to trigger the fans switching to high-power mode. 
