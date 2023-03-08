@@ -77,8 +77,14 @@ Changed the log_window_size option will help tune results depending on the log s
 
 A bar graph using pictures, this takes an image (pic_to_use=flower.png) and divides it into three sections repeating or stretching the middle section to fill the bar. These are set with top_cut_location and bottom_cut_location which are the amount of pixels down from the top. 
 
-use_val_set= day average, 
-middle_method = repeat, 
+    use_val_set= day average 
+                 day min
+                 day max 
+                 day range
+                 last
+
+    middle_method = repeat
+                    stretch  
 
 ![picture_bar_graph](https://user-images.githubusercontent.com/7447727/223823812-5e1c1b6b-0050-4aed-8f40-8d5fcca6e68e.png)
 
