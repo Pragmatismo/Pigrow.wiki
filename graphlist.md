@@ -40,11 +40,62 @@ or using the gui install dialogue.
 
 ![day_night_graph](https://user-images.githubusercontent.com/7447727/223809534-52995ac8-3739-4743-8cc8-9bb2b44cfc72.png)
 
+### Cumulative 
+
+Adds the sum of all prior values to each data point.
+
+![cumulative_graph](https://user-images.githubusercontent.com/7447727/223855776-41d201f9-5ef1-4ee1-a764-58870f51f1ca.png)
+
+(graphing temp like this makes no sense but I didn't have anything that does)
+
+
 ### Colourful 
 
 Each day is given it's own colour to help see daily patterns. 
 
  ![colorful_graph](https://user-images.githubusercontent.com/7447727/223807902-f281a784-4c02-4553-9e92-0d9e15cfaf75.png)
+
+## Threshold Values
+
+Graphs that show use the extremely low, low, high, extremely high values. 
+
+### Thresholds Hourly
+
+The count of value readings that are outside the ideal window.
+
+![thresholds_hourly_graph](https://user-images.githubusercontent.com/7447727/223847173-7ce55023-ff16-4107-9283-9d934ca2dabf.png)
+
+
+### Thresholds Pie
+
+The percentage of values in each threshold window.
+
+![thresholds_pie_graph](https://user-images.githubusercontent.com/7447727/223846933-179d163f-6cc4-484c-96f2-24ef71b4d7ba.png)
+
+
+### Median Hour
+
+The values split into hour bins and coloured based on threshold values
+ 
+![median_hour_graph](https://user-images.githubusercontent.com/7447727/223846730-e499c4cf-cda3-49d8-85bc-50ffdde745eb.png)
+
+## Multiple Log Graphs 
+
+### Two Axis
+
+Must have exactly two logs loaded, gives each their own axis. Useful for comparing trends.
+
+![twoaxis_graph](https://user-images.githubusercontent.com/7447727/223850129-874cc7c9-2ce6-4b87-9edf-599e020b4c8f.png)
+
+### Compare 
+
+Must have exactly two logs loaded, finds the closest data points and compares the values.
+
+When logs are recording with different durations between values this is will visible in the 'Time Difference Between closest log value' section. The following graph shows ambient air temperature recorded with a BME280 every 1 min compared with the CPU temperature recorded every 15 min. 
+
+![compare_graph](https://user-images.githubusercontent.com/7447727/223851853-ac12a6a0-9787-46a9-864e-4ea3115a9d25.png)
+
+(Currently you might need to have the more fine grained dataset as the first one loaded) 
 
 
 ## Log Analysis 
@@ -107,4 +158,7 @@ Located the maximum size of the value bar
     bar_height=334
     bar_width=87
 
+The value labels on the image can be set using the 'Y axis Minimum' and 'Y axis Maximum' settings.  
+
+   
  
