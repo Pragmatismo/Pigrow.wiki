@@ -17,7 +17,7 @@ Take data read from the logs and use it to create various types of graphs which 
 
 [Graph Module Function](https://github.com/Pragmatismo/Pigrow/wiki/graphmodules)
 
-list of graph modules 
+[list of graph modules](https://github.com/Pragmatismo/Pigrow/wiki/graphlist) 
 
 
 ### Datawalls
