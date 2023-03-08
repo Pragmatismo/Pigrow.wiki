@@ -88,3 +88,23 @@ A bar graph using pictures, this takes an image (pic_to_use=flower.png) and divi
 
 ![picture_bar_graph](https://user-images.githubusercontent.com/7447727/223823812-5e1c1b6b-0050-4aed-8f40-8d5fcca6e68e.png)
 
+## Animation
+
+### Icon
+
+Draws a bar on a supplied image, when animated can be overlaid onto a video to provide a graphical display. 
+
+![ani_icon_1677702121](https://user-images.githubusercontent.com/7447727/223841286-f7149eb4-96be-4fc7-87c1-592ce1ebfdca.png)
+
+Set an image with an area to be replaced by the value display bar
+
+    pic_to_use=thermometer.png
+
+Located the maximum size of the value bar
+
+    bar_bottom_x=62
+    bar_bottom_y=350
+    bar_height=334
+    bar_width=87
+
+ 
