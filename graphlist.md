@@ -32,13 +32,32 @@ With only the daily average shown;
 
 ### Day Night 
 
+A line graph overlaid on the day-night graphic which shows either sunset-sunrise or lamp on / lamp off
+
+![day_night_graph](https://user-images.githubusercontent.com/7447727/223809534-52995ac8-3739-4743-8cc8-9bb2b44cfc72.png)
+
+To set the light period to be between 7:00 and 22:00
+
+    use_time=lamp
+    light_on_time_hour=7
+    light_on_time_min=0
+    light_off_time_hour=22
+    light_off_time_min=00
+
+To display use the daily sunset and sunrise times based on global location;
+
+    use_time=sun
+    latitude=51.50
+    longitude=0.12
+
+Default location is London, UK. To change this you can look up your own latitude and longitude. 
+
 For location based sunset/sunrise times this uses the python module suntime which can be installed using;
 
     pip3 install suntime
 
 or using the gui install dialogue. 
 
-![day_night_graph](https://user-images.githubusercontent.com/7447727/223809534-52995ac8-3739-4743-8cc8-9bb2b44cfc72.png)
 
 ### Cumulative 
 
