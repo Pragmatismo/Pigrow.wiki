@@ -4,6 +4,8 @@
 
 ### Line
 
+A simple line graph, will overlay and create a ledger if more than one log is supplied. 
+
 ![line_graph](https://user-images.githubusercontent.com/7447727/223803143-61eb41eb-91f9-450a-8b59-2b86fdf4df95.png)
 
 ### Bar
@@ -12,13 +14,19 @@
 
 ### Histogram
 
+Shows the quantity of similar values for hourly or daily averages. 
+
 ![histogram_graph](https://user-images.githubusercontent.com/7447727/223805688-95ce229c-e8d4-4cee-83ed-4462aad3392f.png)
 
 ### Day Range
 
+Bar chart showing the minimum daily value in blue and the maximum in red.
+
 ![day_range_graph](https://user-images.githubusercontent.com/7447727/223805936-8267ffca-9442-431f-8d00-3a7574daffd3.png)
 
 ### Overlaid Days
+
+Line graph of each day's values overlaid in a different colour, useful for spotting trends and deviations. 
 
 ![overlaid_days_graph](https://user-images.githubusercontent.com/7447727/223806237-55bb58fa-f9bf-4e2a-9139-8570725813f8.png)
 
