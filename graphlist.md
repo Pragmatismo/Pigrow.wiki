@@ -47,6 +47,38 @@ Each day is given it's own colour to help see daily patterns.
  ![colorful_graph](https://user-images.githubusercontent.com/7447727/223807902-f281a784-4c02-4553-9e92-0d9e15cfaf75.png)
 
 
+## Log Analysis 
 
+### Time Difference 
 
+calculates the time difference between log entries, useful for check for intermittent sensors.
+
+![difference_time_graph](https://user-images.githubusercontent.com/7447727/223812132-1872bd6b-7ae2-45aa-8d08-81566f754649.png)
+
+### Value Difference 
+
+the difference in values between each log entry 
+
+![difference_values_graph](https://user-images.githubusercontent.com/7447727/223812837-f28857dd-1b12-4428-bcd3-fcfd02910e30.png)
+
+### Rate of Change
+
+This is not a very good graph, it needs reworking but it can be useful in select situations. 
+
+It attempts to detect the positive and negative movements in the value and mark the change of the value per hour, the value change per period of change, and the duration of the period of change. 
+
+Changed the log_window_size option will help tune results depending on the log size and granularity required. 
+
+![rate_of_change_graph](https://user-images.githubusercontent.com/7447727/223820795-807882b0-74ac-4823-8f09-2ee6b5ea7873.png)
+
+## Graphical 
+
+### picture bar
+
+A bar graph using pictures, this takes an image (pic_to_use=flower.png) and divides it into three sections repeating or stretching the middle section to fill the bar. These are set with top_cut_location and bottom_cut_location which are the amount of pixels down from the top. 
+
+use_val_set= day average, 
+middle_method = repeat, 
+
+![picture_bar_graph](https://user-images.githubusercontent.com/7447727/223823812-5e1c1b6b-0050-4aed-8f40-8d5fcca6e68e.png)
 
