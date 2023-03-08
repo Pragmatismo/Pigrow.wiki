@@ -39,14 +39,15 @@ There are two ways of selecting which value to use from the log, the locational 
 
 Same as the date field with the added option to remove a character string for logs that include units which cause problems when converting to numbers. 
 
-Also the value position can be set to match_text in which case the value_split_pos becomes the name of the data field, for example; 
+Also the value position can be set to match_text in which case the value_split_pos points to the side of the value to find the key, normally 0 which is the left side. key_pos becomes the name of the field; 
 
     value_pos=match_text
     value_split==
-    value_split_pos=cpu_temp
+    value_split_pos=0
     value_rem='C
+    key_pos=cpu_temp
 
-The key field is not very important in most uses (it will likely be mostly removed soon); 
+The key field is not very important in most uses (it will likely be mostly removed soon). it's split chr and split pos are not used when value_pos=match_text, when used positionally it's similar to the other two; 
 
     key_pos=8
     key_split==
