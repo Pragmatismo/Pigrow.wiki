@@ -39,12 +39,11 @@ This will be imported by either the gui or the make graph script on the pi, must
 
 graph_path is also required and is the output path of the finished graph.    
 
-extra=<extra settings dict> an optional dictionary of settings to be changed,   e.g. 
-
+extra=<extra settings dict> an optional dictionary of settings to be changed,   e.g. to mark each point on a line graph with a small circle 
     extra['marker'] = "o" 
-to mark each point on a line graph with a small circle or 
-
-    extra['marker'] = "" 
+ 
 to disable markers. 
+    extra['marker'] = "" 
+
 
  
