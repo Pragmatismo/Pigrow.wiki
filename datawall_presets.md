@@ -38,6 +38,8 @@ The data for the graph is loaded using a log preset, data extraction settings ca
     log_setting = limit_date:week
     load_log   
 
+### Graph Settings 
+
 once the log has been loaded the graph module must be selected 
 
     graph_module = line
@@ -67,6 +69,8 @@ We can make as many graphs as we like, to make a humid graph we might add
     graph_setting = size_h:6
     graph_setting = size_v:3
     make_graph
+
+### The Datawall 
 
 If no datawall module is selected you can use the datawall preset to simple make a list of graphs, when a datawall module is selected it will be imported and handed a list of information. 
 
