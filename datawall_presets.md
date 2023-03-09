@@ -22,15 +22,17 @@ runs the picture info module on the raspberry pi, e.g. picture_recent.py which r
 
 (note, the old gui will save this image into your caps folder when making the datawall - when using more complex picture scripts that create edited images this behaviour may be annoying though won't cause any problems, you'll need to delete them before making a timelapse though)  
 
-### Loading logs 
-
-before making a graph you need to load the log, logs can also be passed to the datawall module for further processing if required. 
+### New Graph
 
 First the graph must be initiated and named, 
 
     graph_name = temp
 
-then the data for the graph is loaded using a log preset, data extraction settings can then be changed if required, see [log preset](link to that here) for more information. Finally the log must be loaded which is called by a line reading 'load_log'.  
+### Loading logs 
+
+before making a graph you need to load the log, logs can also be passed to the datawall module for further processing if required. 
+
+The data for the graph is loaded using a log preset, data extraction settings can then be changed if required, see [log preset](link to that here) for more information. Finally the log must be loaded which is called by a line reading 'load_log'.  
 
     log_preset = temp_bme.txt
     log_setting = limit_date:week
