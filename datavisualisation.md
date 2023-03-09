@@ -30,5 +30,5 @@ This image file can then be uploaded or displayed wherever is appropriate.
 
 [Datawall Presets](https://github.com/Pragmatismo/Pigrow/wiki/datawall_presets) 
 
-[Datawall Modules](https://github.com/Pragmatismo/Pigrow/wiki/datawall_pmodules)
+[Datawall Modules](https://github.com/Pragmatismo/Pigrow/wiki/datawall_modules)
  
