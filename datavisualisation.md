@@ -9,6 +9,8 @@ Read current system information, logs, or folders and give a concise text output
 
 [Info Module Function](https://github.com/Pragmatismo/Pigrow/wiki/infomodule_writing)
 
+[list of info modules](https://github.com/Pragmatismo/Pigrow/wiki/infomlist)
+
 ### Graphs modules  
 
 Take data read from the logs and use it to create various types of graphs which can show the information in various ways such as simple line graphs of the values, rate of change, with day-night (or lamp on/off) changes overlaid, etc. 
