@@ -1,7 +1,7 @@
 
 # Making a Datawall on the Pi 
 
-Datawalls can be constructed on the pi to be displayed on a screen, hosted locally or uploaded to an internet service such as email, reddit, etc. 
+Datawalls can be constructed on the pi to be displayed on a screen, hosted locally or uploaded to an internet service such as email, reddit, etc. Due to the limitations of the Raspberry Pi this can be a slow process, it's recommended to make datawalls via the GUI where possible. 
 
 ## Making the Datawall 
 
@@ -16,4 +16,8 @@ The outpath can be set using
     out=/home/<USERNAME>/Pigrow/graphs/selflog_dw.png 
 
 Note: Depending on the size of the logs, complexity of the datawall and version of the raspberry pi this may take some time to complete, if updating a display do not schedule datawall creation without checking each job will have time to complete before the next one tries to start - standard datawall modules are not intended as a live display.  
+
+### Creating only graphs 
+
+The datawall script can be run without a datawall module supplied, in this case the graphs listed in the preset file will be created in the ~/Pigrow/graphs folder named datawall_graph_<num>.png (this will be upgraded to improve graph naming soon) 
 
