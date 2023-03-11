@@ -18,6 +18,8 @@ The Pigrow is an open source growbox control suite, it comprises of various tool
 
 ### tools 
 
+**[trigger tools](https://github.com/Pragmatismo/Pigrow/wiki/trigger_tools)**
+
 **[cron tools](https://github.com/Pragmatismo/Pigrow/wiki/gui_cron_tools)**
 
 **[system logs](https://github.com/Pragmatismo/Pigrow/wiki/diagnostic-system-logs)**
