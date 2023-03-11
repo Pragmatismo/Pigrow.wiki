@@ -39,7 +39,7 @@ Outputs the currently connected wifi network's name.
 ### Saved Wifi
 Outputs a list of wifi networks saved in wpa_supplicant.conf
 
-### Pigrow 
+## Pigrow 
 
 ### Box Name
 The name of the pigrow as determined by the pigrow config file
