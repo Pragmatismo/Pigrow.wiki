@@ -13,6 +13,19 @@ The version and board revision of your Raspberry Pi
 ### Power warnings 
 Shows and power or temperature warnings as reported by the system since boot. 
 
+### Syslog Cron
+Reads the system log and creates a list of cron jobs that have been run since the start of the log, generally the log is only a day or two long.
+
+e.g.
+
+    syslog start time: 2023-03-11 06:26:01
+
+    Cron CMD script (/home/pi/Pigrow/scripts/cron/selflog.py) has been called 52 times.
+    Last call was at 2023-03-11 19:15:01, which was 0:11:43.590110 ago.
+    Time difference between last 5 calls: 0:15:00, 0:15:00, 0:15:00, 0:15:00, 0:15:00
+
+show selflog.py has been run 52 times, triggering every 15 min. It was last run 11 minuets ago. 
+
 ### Camera 
 Shows if the picam is enabled and how many are detected plus a list of webcams detected and their location. 
 
