@@ -6,9 +6,9 @@ Create A single image combining information from info modules, graphs and log an
 
 ## Selflog 
 
-Preset: datawall_selflog.txt
+**Preset: datawall_selflog.txt**
 
-Module: datawall_selflog.py
+**Module: datawall_selflog.py**
 
 A very basic display of information from selflog.txt created by [selflog.py](https://github.com/Pragmatismo/Pigrow/wiki/diagnostic-system-logs#selflogpy), designed to show basic system health at a glance. 
 
@@ -24,9 +24,7 @@ This can be used to spot over heating, running low on disk space, heavy system l
 Shows the most recent image, the on-off state of relays, temp and humid graphs, recent switch log activity and recent error log activity. Can be used with presets for showing the last day, week, or the entire log.
 
 Preset:datawall_basic_daily.txt
-
        datawall_basic_weekly.txt
-
        datawall_basic_all.txt
 
 Module:datawall_basic_info.py 
