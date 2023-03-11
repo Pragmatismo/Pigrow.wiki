@@ -5,6 +5,8 @@ Datawalls can be constructed on the pi to be displayed on a screen, hosted local
 
 Due to the limitations of the Raspberry Pi this can be a slow process, it's recommended to make datawalls via the GUI where possible. 
 
+- Optimization of this script is on the TODO list
+
 ## Making the Datawall 
 
 To construct a datawall locally you need to have a [datawall module](https://github.com/Pragmatismo/Pigrow/wiki/datawall_modules) and the associated preset [datawall preset](https://github.com/Pragmatismo/Pigrow/wiki/datawall_presets). These can then be supplied to modular_datawall.py found in the ~/Pigrow/scripts/visualisations folder, note if writing your own modules and presets once they're working in the GUI ensure to copy them to the appropriate folders on the pi. 
