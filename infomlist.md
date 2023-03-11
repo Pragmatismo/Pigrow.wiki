@@ -33,6 +33,10 @@ Shows if the picam is enabled and how many are detected plus a list of webcams d
 
 The current Datetime on your system as reported by python datetime module, this is the time that will be used in logs. 
 
+### video
+
+Shows if video power is on, the output device and current screen resolution. 
+
 ## Sensors 
 
 ### i2c 
@@ -103,6 +107,10 @@ NOTE: If your pigrow is working and doing everything you need then ther's no nee
 
 Always ensure you have config files backed up when updating your system. 
 
+### git update
+
+Gives more information on the pigrow update status, this is mostly a developer tool. 
+
 ### check lamp
 Checks the lamp cron jobs and shows it's current timing setup. 
 
@@ -110,6 +118,9 @@ Checks the lamp cron jobs and shows it's current timing setup.
 Checks to see if trigger water or button watcher are being loaded @reboot in cron, if so checks if they're running out outputs their status. 
 
 This also checks for checkDHT.py and mentions it's now obsolete. 
+
+### check_system
+Similar to control_check but checks a list of scripts included in the file, this mostly exists as a template if you want to copy it and edit the script list. 
 
 ### dirlocs check
 Checks the now obsolete ~/Pigrow/config/dirlocs.txt file, use of this file is being removed from the system. 
