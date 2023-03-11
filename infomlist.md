@@ -101,5 +101,15 @@ Checks to see if the pigrow repo has been updated.
 
 NOTE: If your pigrow is working and doing everything you need then ther's no need to upgrade until you want to try out a new features. Always check your pigrow is working as expected after an update.
 
+Always ensure you have config files backed up when updating your system. 
+
 ### check lamp
 Checks the lamp cron jobs and shows it's current timing setup. 
+
+### control check
+Checks to see if trigger water or button watcher are being loaded @reboot in cron, if so checks if they're running out outputs their status. 
+
+This also checks for checkDHT.py and mentions it's now obsolete. 
+
+### dirlocs check
+Checks the now obsolete ~/Pigrow/config/dirlocs.txt file, use of this file is being removed from the system. 
