@@ -3,7 +3,7 @@
 
 Datawalls can be constructed on the pi to be displayed on a screen, hosted locally or uploaded to an internet service such as email, reddit, etc. 
 
-Due to the limitations of the Raspberry Pi this can be a slow process, it's recommended to make datawalls via the GUI where possible. 
+Due to the limitations of the Raspberry Pi this can be a slow process, it's recommended to make datawalls via the GUI where possible. If it's taking a very long time check your log files aren't needlessly long and consider trimming if they are. 
 
 - Optimization of this script is on the TODO list
 
