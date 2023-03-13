@@ -1,6 +1,6 @@
 ### How the Pigrow Functions 
 
-The pigrow is a series of small scripts which run on the raspberry pi, these are mostly run by cron at set times or triggered when sensor values change, buttons are pushed and they can be run remotely via the gui, phoneapp, or similar. 
+The pigrow is a series of small scripts which run on the raspberry pi, these are mostly run by cron at set times, triggered when sensor values change, buttons are pushed or they can be run remotely via the gui, phoneapp, or similar. 
 
 ## Config File
 
