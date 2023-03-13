@@ -67,6 +67,14 @@ This looks for devices that are turned _on and _off daily, it checks to see if t
 
 ### Controlling Relays via Trigger
 
+Devices can be controlled using log triggers, these use trigger_watcher.py to monitor logs in the Pigrow/logs folder and call a script when the selected value crosses the selected threshold. 
+
+trigger_watcher.py should be started at boot by cron.
+
+[setting up a trigger](https://github.com/Pragmatismo/Pigrow/wiki/trigger_create)
+
+[trigger_watcher.py function](https://github.com/Pragmatismo/Pigrow/wiki/trigger_watcher_funct)
+
 ## Other control methods 
 
 ### pulse speed
