@@ -37,6 +37,8 @@ Loads the file /Pigrow/config/trigger_events.txt, this is a comma separated list
                       several tasks such as switching a device and messaging the
                       user.
 
+- Note commas can be included in the cmd section of the line without causing problems. 
+
 
 ### observe the log files
 
