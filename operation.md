@@ -49,6 +49,12 @@ Relay modules are simple devices that act as switches for powered devices, the e
 
 (section not yet written, it's super simple tho just use the gui) 
 
+### Relay control scripts 
+
+[device_on and device_off](https://github.com/Pragmatismo/Pigrow/wiki/relay_script_onoff)
+
+[pulse_relay.py](https://github.com/Pragmatismo/Pigrow/wiki/relay_script_pulse)
+
 ### Simple Cron Timing
 
 Used for devices like lamps which are turned on and off at a set times
@@ -89,7 +95,7 @@ trigger_watcher.py should be started at boot by cron.
 
 ## device control methods beyond simple relays;  
 
-### pulse speed
+### pulse 
 
 
 ### Hardware PWM (Pulse Width Modulation)
