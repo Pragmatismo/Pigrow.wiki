@@ -10,7 +10,7 @@ Each pulsing device requires it's own pulse_relay script running.
 
 Pulse duration is controlled using settings in the pigrow_config.txt file, it requires a standard setup relay device with an added command for it's on and off period durations;
 
-    pulse_<device name>=<on period>:<off period>
+    pulse_\<device name>=<on period>:<off period>
 
 For example a waterpump controlled by a relay on GPIO 21  could be turned for 30 seconds then off for 60 seconds with the settings;
 
@@ -18,7 +18,7 @@ For example a waterpump controlled by a relay on GPIO 21  could be turned for 30
     gpio_waterpump_on=low
     pulse_waterpump=30:60
 
-To temporarily pause pulsing the pulse_<device>= can be set to 
+To temporarily pause pulsing the pulse_\<device>= can be set to 
 
     1:0   steady on
     0:1   steady off   
