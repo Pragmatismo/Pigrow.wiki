@@ -41,7 +41,33 @@ There are various ways of control devices with the pigrow, the most common is si
 
 It's also possible to control motors using H-bridge control, hardware and software PWM, or through external module which can be useful when controlling switches, pumps, window opening, or etc.
 
-### Relays 
+## Relays 
+
+Relay modules are simple devices that act as switches for powered devices, the easiest way to use them is to wire them to the live wire of a plug so the flow can be connected or disconnected thus turning the plug on or off as required. Relays are controlled with a single GPIO pin set to output mode and set as HIGH (3.3V) or LOW (GND), there are several ways of controlling a relay with the pigrow.
+
+-setting up relay
+
+### Simple Cron Timing
+
+Used for devices like lamps which are turned on and off at a set times
+
+-timing
+-
+
+When using simple cron timing to control a relay it's important to have the script startup_set_relays.py run when the raspberry pi turns on, this script is run automatically when trigger_watcher.py starts, if you are not using trigger_watcher.py this can done via a cron @reboot job, which can be added via the gui, in the cron file it will read;
+
+    @reboot /home/_<username>_/Pigrow/scripts/autorun/startup_set_relays.py 
+
+This script looks for daily timed relay control jobs in cron, these are jobs that appear in cron as;
+
+    30 7 * * * /home/_<username>_/Pigrow/scripts/switches/lamp_on.py    
+    30 19 * * * /home/_<username>_/Pigrow/scripts/switches/lamp_off.py
+
+This looks for devices that are turned _on and _off daily, it checks to see if the current time falls within the on or off window and triggers the relay as appropriate.  
+
+### Controlling Relays via Trigger
+
+## Other control methods 
 
 ### pulse speed
 
