@@ -35,7 +35,7 @@ Once the sensor is set up and it's details saved to the config it can be called 
 
 The add sensor dialogue box will create a repeating cron job which calls this sensor at the set interval to create a log of all the recorded values. This can be used to create graphs and to control triggers to send alerts or activate devices. 
 
-## device control
+# Device Control
 
 There are various ways of control devices with the pigrow, the most common is simple relay control where the raspberry pi triggers a relay to turn on or off a device like a lamp, heater, or humidifier. 
 
