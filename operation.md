@@ -45,14 +45,19 @@ It's also possible to control motors using H-bridge control, hardware and softwa
 
 Relay modules are simple devices that act as switches for powered devices, the easiest way to use them is to wire them to the live wire of a plug so the flow can be connected or disconnected thus turning the plug on or off as required. Relays are controlled with a single GPIO pin set to output mode and set as HIGH (3.3V) or LOW (GND), there are several ways of controlling a relay with the pigrow.
 
--setting up relay
+- setting up relay
+
+(section not yet written, it's super simple tho just use the gui) 
 
 ### Simple Cron Timing
 
 Used for devices like lamps which are turned on and off at a set times
 
--timing
--
+- timing
+
+(also not written)
+
+- resetting relays when the system reboots. 
 
 When using simple cron timing to control a relay it's important to have the script startup_set_relays.py run when the raspberry pi turns on, this script is run automatically when trigger_watcher.py starts, if you are not using trigger_watcher.py this can done via a cron @reboot job, which can be added via the gui, in the cron file it will read;
 
@@ -65,7 +70,11 @@ This script looks for daily timed relay control jobs in cron, these are jobs tha
 
 This looks for devices that are turned _on and _off daily, it checks to see if the current time falls within the on or off window and triggers the relay as appropriate.  
 
-### Controlling Relays via Trigger
+## triggering events from sensor readings 
+
+These read the log and look for changes that take things above a set value, for example the temperature rising above 25 C might be used to trigger the fans switching to high-power mode, falling below 15 might turn on the heater. 
+
+### log triggers
 
 Devices can be controlled using log triggers, these use trigger_watcher.py to monitor logs in the Pigrow/logs folder and call a script when the selected value crosses the selected threshold. 
 
@@ -75,7 +84,10 @@ trigger_watcher.py should be started at boot by cron.
 
 [trigger_watcher.py function](https://github.com/Pragmatismo/Pigrow/wiki/trigger_watcher_funct)
 
-## Other control methods 
+
+
+
+## device control methods beyond simple relays;  
 
 ### pulse speed
 
@@ -90,6 +102,3 @@ trigger_watcher.py should be started at boot by cron.
  
  
 
-## triggering events from sensor readings 
-
-These read the log and look for changes that take things above a set value, for example the temperature rising above 25 C might be used to trigger the fans switching to high-power mode. 
