@@ -95,10 +95,11 @@ trigger_watcher.py should be started at boot by cron.
 
 ## device control methods beyond simple relays;  
 
-### pulse 
-
 
 ### Hardware PWM (Pulse Width Modulation)
+
+### Software PWM 
+
 
 ## External Modules for power control 
 
