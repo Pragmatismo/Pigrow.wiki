@@ -44,8 +44,8 @@ Hosting a webpage on the pi lets you view it on the local network (wan hosting c
 
 the folder should be set to the path of the folder containing the website you want to host, this includes three subfolders;
 
-   templates - contains index.html which is the page to display.
-   static    - folder for images, JavaScript, CSS, etc
-   handler   - contains [handler.py](https://github.com/Pragmatismo/Pigrow/wiki/website_handler) and any associated files 
+-   templates - contains index.html which is the page to display.
+-   static    - folder for images, JavaScript, CSS, etc
+-   handler   - contains [handler.py](https://github.com/Pragmatismo/Pigrow/wiki/website_handler) and any associated files 
  
 There's currently only one example webpage [basic](https://github.com/Pragmatismo/Pigrow/wiki/webpage_basic) which demonstrates the use of the basic handler.py which allows running info modules, reading recent log entries and creating datawalls. 
