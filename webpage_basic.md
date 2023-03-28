@@ -16,5 +16,6 @@ displays last 5 entries of a log file
     datawall:<name of datawall preset>+<name of datawall module> 
 creates a datawall using the supplied preset and module, if no module is supplied it will display the first graph created by the datawall.  
 
-![Screenshot from 2023-03-29 00-17-00](https://user-images.githubusercontent.com/7447727/228388733-2f32735f-7903-43ae-a39b-5bade86ab86f.png)
+![Screenshot from 2023-03-29 00-58-18](https://user-images.githubusercontent.com/7447727/228392686-1dc23fc2-0276-480d-b728-2bf210cbe755.png)
+
 
