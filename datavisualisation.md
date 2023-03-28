@@ -49,3 +49,5 @@ the folder should be set to the path of the folder containing the website you wa
 -   handler   - contains [handler.py](https://github.com/Pragmatismo/Pigrow/wiki/website_handler) and any associated files 
  
 There's currently only one example webpage [basic](https://github.com/Pragmatismo/Pigrow/wiki/webpage_basic) which demonstrates the use of the basic handler.py which allows running info modules, reading recent log entries and creating datawalls. 
+
+Once running it can be viewed via a web browser on any system connected to the local network, using the pi's ip address followed by the port, for example: http://192.168.0.178:8080/
