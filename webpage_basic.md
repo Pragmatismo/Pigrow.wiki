@@ -7,7 +7,7 @@ It contains a text info box which sends a text string to the handler.py program 
 
 there are three usable commands in the basic example; info, log, and datawall 
 
-    info:name of info module   
+    info:<name of info module>   
 runs an info module 
 
     log:<name of log file>
