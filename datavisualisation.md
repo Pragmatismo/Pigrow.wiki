@@ -40,7 +40,7 @@ This image file can then be uploaded or displayed wherever is appropriate.
 
 Hosting a webpage on the pi lets you view it on the local network (wan hosting coming soon), to host the webpage we need to have running;
 
-    Pigrow/scripts/autorun/host_webpage folder=/home/<username>/Pigrow/webpage/basic 
+    Pigrow/scripts/autorun/host_webpage.py folder=/home/<username>/Pigrow/webpage/basic 
 
 the folder should be set to the path of the folder containing the website you want to host, this includes three subfolders;
 
