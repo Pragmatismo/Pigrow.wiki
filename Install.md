@@ -38,6 +38,6 @@ the new version still in the testing phase can be run with;
 
 Open the gui, go to system tab and press install pigrow. 
 
-(Adding new install items)[https://github.com/Pragmatismo/Pigrow/wiki/Install_items]
+[Adding new install items](https://github.com/Pragmatismo/Pigrow/wiki/Install_items)
 
 I'm currently writing the new install process so will update this with full instructions when it's done.
