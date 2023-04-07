@@ -39,7 +39,16 @@ Looks for the location of a given file,
 
     test=file
 
+### apt 
 
+Checks to see if a program is installed by using the command 'which' and the programs name, e.g.
+
+    which mpv 
+
+returns the path to the program file for mpv (/usr/bin/mpv) when installed and nothing when it's not
+
+    test=apt
+    import=<program name>  
 
 ## Available Install Methods 
 
