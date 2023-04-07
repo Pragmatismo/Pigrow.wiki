@@ -10,7 +10,7 @@ The files are simple key=value lists of information;
 
     install_method=pip
     package_name=adafruit-circuitpython-bme280
-    test_method=import 
+    test=import 
     import=adafruit_bme280
 
 this tells it to use pip to install the package using the supplied package name, it also tells it to test if it's successfully installed by attempting to import it into python using the supplied name. 
@@ -23,21 +23,21 @@ To test if something is currently installed there are several methods depending 
 
 Attempts to import the package into python and sets to false if import fails. 
 
-    test_method=import
+    test=import
     import=<package name as used in python>
 
 ### git folder test
 
 Checks for the existence of the folder and the git log file, this should indicate a completed install.
 
-    test_method=git
+    test=git
     
 
 ### file
 
 Looks for the location of a given file, 
 
-    test_method=file
+    test=file
 
 
 
