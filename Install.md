@@ -1,4 +1,4 @@
-# New remote pigrow will be released today, these instructions are currently being rewritten to use the improved install system 
+# these instructions are currently being rewritten to use the improved install system 
 
 ## Install
 
@@ -10,11 +10,8 @@ To use the raspberry pi first install the GUI on the computer you'll be using to
 
 Download the latest version from [Pigrow Windows Remote](https://github.com/Pragmatismo/pigrow_windows_remote)
 
-The new gui is a work in progress so you'll need to download [pigrow_remote_4_9b.zip](https://github.com/Pragmatismo/pigrow_windows_remote/blob/master/pigrow_remote_4_9b.zip) to use the old install method, this will be updated very soon.
 
-The most recent test version, [test_guiWin_005.zip](https://github.com/Pragmatismo/pigrow_windows_remote/blob/master/test_guiWin_005.zip), has expanded features but the install is currently not enabled - it will be enabled in the next one.
-
-Both can be used at the same time without any problems, the latter lacks graphs and timelapse tools as well as a few other minor things but all these are in the process of being added to the new gui.
+NOTE : The new gui is a work in progress so you'll need to download [pigrow_remote_4_9b.zip](https://github.com/Pragmatismo/pigrow_windows_remote/blob/master/pigrow_remote_4_9b.zip) to use some of the features which have yet to be ported over into the new system (Graphs and Timelapse) these will be added soon.  
 
 ### Linux/Mac;
 
@@ -30,12 +27,12 @@ it might tell you that you need to install dependencies, on ubuntu you're probab
 
     apt install **(look up current package name for wx python, its one of the gtk ones)**  
 
-the new version still in the testing phase can be run with;
+the new version of the app can be run with;
 
      python3 ~/Pigrow/scripts/gui/test/test_gui.py
 
 
-## **Pigrow base installed on Raspberry Pi**
+## **Pigrow base install on Raspberry Pi**
 
 Open the gui, go to system tab and press install pigrow. 
 
