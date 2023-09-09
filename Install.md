@@ -1,5 +1,3 @@
-# these instructions are currently being rewritten to use the improved install system 
-
 ## Install
 
 To use the raspberry pi first install the GUI on the computer you'll be using to connect with the raspberry pi, there's a Windows .exe version and linux/mac versions (though unfortunately it can't run on a raspberry pi).
