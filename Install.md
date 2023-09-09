@@ -1,6 +1,6 @@
 ## Install
 
-To use the raspberry pi first install the GUI on the computer you'll be using to connect with the raspberry pi, there's a Windows .exe version and linux/mac versions (though unfortunately it can't run on a raspberry pi).
+To use the raspberry pi first install the GUI on the computer you'll be using to connect with the raspberry pi, there's a Windows .exe version and native python versions for running on linux/mac  (though unfortunately it requires WX-Python which can't run on a raspberry pi).
 
 ## **Installing the GUI**
 
@@ -21,7 +21,7 @@ the original gui can be run with
 
      python3 ~/Pigrow/scripts/gui/pigrow_remote.py
 
-it might tell you that you need to install dependencies, on ubuntu you're probably best off installing WX using apt rather than pip,
+depending on your system it might tell you that you need to install dependencies, on ubuntu you're probably best off installing WX using apt rather than pip,
 
     apt install **(look up current package name for wx python, its one of the gtk ones)**  
 
