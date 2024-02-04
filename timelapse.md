@@ -2,6 +2,8 @@
 
 Video guide on the timelapse tools - https://www.youtube.com/watch?v=nElWSF5i3jc 
 
+![The Timelapse Tab](https://i.imgur.com/8pE1Pnc.png)
+
 ### Triggering camera using CRON 
 
 ## Creating Modular Tools
