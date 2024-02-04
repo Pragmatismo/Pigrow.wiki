@@ -1,5 +1,7 @@
 # Timelapse tools
 
+Video guide on the timelapse tools - https://www.youtube.com/watch?v=nElWSF5i3jc 
+
 ### Triggering camera using CRON 
 
 ## Creating Modular Tools
