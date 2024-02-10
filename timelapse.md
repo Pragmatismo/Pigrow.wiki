@@ -6,6 +6,14 @@ Video guide on the timelapse tools - https://www.youtube.com/watch?v=nElWSF5i3jc
 
 ### Image Path
 
+Allows you to load an image set. 
+
+'open caps folder' will open the currently connected Pigrow's local caps folder. 
+
+'select caps set' opens all images in the selected file that start with the same name, for example selection caps_<timestamp>.jpg will open all images starting with caps_. 
+
+select caps folder' opens all images in the same folder, this will combine sets starting the the alphabetically first set - note if image sets have different image resolutions you will not be able to render a video, though you might be able to use other tools. 
+
 ### Frame Select
 
 ### Video Settings
