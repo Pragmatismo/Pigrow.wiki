@@ -4,11 +4,35 @@ Video guide on the timelapse tools - https://www.youtube.com/watch?v=nElWSF5i3jc
 
 ![The Timelapse Tab](https://i.imgur.com/8pE1Pnc.png)
 
+### Image Path
+
+### Frame Select
+
+### Video Settings
+
+### Render
+
+### Info Box
+
+### Analyse Set 
+
+### Create Image Set 
+
+
+
+## Capture 
+
 ### Triggering camera using CRON 
+
+A tool to automatically add and edit a timelapse cronjob will be added into the camera tab in a future version, hopefully at that point i'll remember to come back here and change this to explain it. 
+
+### Quick Capture Tool
+
+The prior quick capture tool is being upgraded with a much better one and will be documented here soon. 
 
 ## Creating Modular Tools
 
-Several of the tools are modular and import a simple python function to perform the task, these scripts are found in the timelapse_modules folder. The GUI will automatically read the scripts in this folder using a set naming structure consisting of the type of module followed by an underscore then the module name without any space or special characters, it must written in saved as a .py file.
+Several of the tools are modular and import a simple python function to perform the task, these scripts are found in the timelapse_modules folder. The GUI will automatically read the scripts in this folder using a set naming structure consisting of the type of module followed by an underscore then the module name without any space or special characters, it must saved as a .py file.
 
     .../timelapse_modules/analyse_time.py
 
