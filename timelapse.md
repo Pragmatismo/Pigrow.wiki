@@ -8,12 +8,18 @@ Video guide on the timelapse tools - https://www.youtube.com/watch?v=nElWSF5i3jc
 
 ## Creating Modular Tools
 
+Several of the tools are modular and import a simple python function to perform the task, these scripts are found in the timelapse_modules folder. The GUI will automatically read the scripts in this folder using a set naming structure consisting of the type of module followed by an underscore then the module name without any space or special characters, it must written in saved as a .py file.
 
+    .../timelapse_modules/analyse_time.py
+
+for example is loaded into the 'Image Set Analyse' tool drop-down as 'time', this is handed the currently selected set of timelapse images from which it reads the timestamp stored in the file name and creates a graph of how many seconds have elapsed since the first image was taken. The graph is then saved to the output location provided. 
+
+While primarily designed to work in the timelapse tab of the gui the tools are also designed to work in the datawall system and other display features so should output an image file rather than display using a gui tool such as matplotlib.show() - though when making a custom script for personal use doing this can work and provide useful functionality. 
 
 
 ### Timelapse Set Analysis Tools 
 
-Reads the currently selected image set and performs some form of analysis then creating a single image which displays the results. 
+Reads the currently selected image set and performs some form of analysis then creates a single image which displays the results. 
 
 Module naming structure; 
 
