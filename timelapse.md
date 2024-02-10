@@ -24,13 +24,15 @@ Use Every - allows you to skip frames to speed up the rate the video plays, usin
 
 This is a modular tool, for information on writing your own script see lower on the page. 
 
-Last - 
+Last - Allows you to set a time limit on the frames, limiting to the last hours, days, weeks, etc.  
 
-Min File Size -
+Min File Size - Limits to only files larger than the given size, this can be useful for removing bad or black frames as they generally contain far less data so have a significantly lower filesize. To determine the ideal value the set analyse tool 'filesize' can be useful, it creates a graph of each image in the set's filesize.
 
-Clip Before - 
+Clip Before - don't include any image before the given time, this can be useful if the lamp is timed to come on at 8am for example. Note if the lamp doesn't turn off until 1am then these pictures will also be removed so using min file size or another method would be better. 
 
-Clip After 
+Clip After - same as clip before but removes any images taken every day after the given time. 
+
+
 
 ### Video Settings
 
