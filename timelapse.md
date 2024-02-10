@@ -16,6 +16,22 @@ select caps folder' opens all images in the same folder, this will combine sets 
 
 ### Frame Select
 
+Use Every - allows you to skip frames to speed up the rate the video plays, using every 3rd frame for example will skip two frames out of every three. The frame selection mode allows you how to select which frame out of the group to use, this can help remove bad or erratic frames to cut down flickering.
+
+    strict            - uses every Nth frame 
+    average           - uses the frame that's filesize is closest to the average file size.
+    rolling average   - uses the frame that's filesize is most average within each set of every N frames. 
+
+This is a modular tool, for information on writing your own script see lower on the page. 
+
+Last - 
+
+Min File Size -
+
+Clip Before - 
+
+Clip After 
+
 ### Video Settings
 
 ### Render
