@@ -33,10 +33,24 @@ Clip Before - don't include any image before the given time, this can be useful 
 Clip After - same as clip before but removes any images taken every day after the given time. 
 
 
-
 ### Video Settings
 
+Audio - Select an audio file to include in the rendered video.
+
+Credits - Creates a list of extra frames to add to the end of the timelapse, the box next to it sets the time in seconds to show the credits which results in FPS x Seconds extra frames being added. 
+
+Some file formats like mp4 might miss the final frames in a video so to ensure it shows the last moments it can be useful to freeze the final frame for a second or two. 'Freeze' will do this, for more complex options see the explanation of writing your own module later on this page. 
+
+
 ### Render
+
+FPS - the frame rate of the output video, common values are 24, 30, or 60 but for shorter videos where you want to linger on each frame longer 15, 10, 7, etc can be effective.  
+
+Outfile - The full path to the desire output file, the extension determines the type of file rendered; .mp4 .gif .avi and others are available check the mpv or ffmpeg documentation for more information.  
+
+Render - This uses MPV to render the selected images into a video.
+
+Play - Uses MPV to play the video file, MPV is a great lightweight video player with a huge amount of control mostly through keyboard shortcuts. Crtl-l for example will set it to loop the current playing video, < and > (without shift so actually , and .) will advance or rewind a paused video one frame at a time. 
 
 ### Info Box
 
@@ -96,9 +110,7 @@ Module naming structure;
 
 ### Credits 
 
-Creates a list of extra frames to add to the end of the timelapse, the box next to it sets the time in seconds to show the credits, this results in FPS x Seconds extra frames being added. 
-
-Some file formats like mp4 might miss the final frames in a video so to ensure it shows the last moments it can be useful to freeze the final frame for a second or two. 'Freeze' will do this and has no module.
+Creates frames to extend the rendered video with a frozen last frame or procedurally generated frames. 
 
 Module naming structure; 
 
