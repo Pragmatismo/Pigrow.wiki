@@ -52,13 +52,20 @@ Render - This uses MPV to render the selected images into a video.
 
 Play - Uses MPV to play the video file, MPV is a great lightweight video player with a huge amount of control mostly through keyboard shortcuts. Crtl-l for example will set it to loop the current playing video, < and > (without shift so actually , and .) will advance or rewind a paused video one frame at a time. 
 
-### Info Box
 
 ### Analyse Set 
 
+This is a tool that takes the current set of selected images after the frame select options have been applied and performs the selected analysis which is output as a single image and displayed below the control (click to open it or load where it's saved at .../frompigrow/<boxname>/temp/results_image.png) 
+
+This is a modular tool and the default tools will soon be upgraded, for more information on how to edit and create your own modules to analyse the image set details are provided later in this document. 
+
 ### Create Image Set 
 
+Overlay Image Set - Allows you to overlay one image set or animated graph / dial onto the current image set, a third image set will be created at the given folder path using the same timestring. Each frame's timestring is read from the filename for both sets and the frame from the overlay set with the closest time to the main set is selected, you can choose to use the closest frame from before the time of the main set's frame, the closest time after the frame or simply the smallest time difference. 
 
+Stylise Set - Takes the current set of selected images similar to analyse set but creates an alternate set of modified images saved into the provided folder, these are named with the same datetime as the original set making it easy to overlay as a picture in picture image using the overlay image set tool. 
+
+This is a modular tool and the example scripts will be upgraded and added to, information on creating your own stylise set tools is located later in the document. 
 
 ## Capture 
 
