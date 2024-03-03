@@ -46,3 +46,33 @@ this is a script which reads the camera config file and creates a command to run
 ### motion
 
 This can be used with either a webcam or picam to detect motion and record timelapse. 
+
+# Capturing Timelapse 
+
+### Quick Timelapse 
+
+To start recording a short timelapse sequence open the Quick Timelapse dialog box, choose your settings, send them to the pi then press start - you can change settings such as set name and delay between images without stopping the recording. 
+
+![Quick Timelapse Dialog Box](https://imgur.com/WZOuZkW)
+
+set name is the name that will be used in the filename, this allows you to select only one set from the folder in the timelapse tab.
+
+delay between frames is the amount of seconds paused between taking an image, note that there is a natural delay between images so take this into account. 
+
+frame limit is the amount of frames to take before stopping, alternatively set it to -1 for it to loop continually until the stop button is pressed. 
+
+![Quick Timelapse Running](https://imgur.com/uP6TJbj)
+
+When running it will display the output of the capture script as the images are taken.
+
+### Long Duration Timelapse
+
+To record Long Duration timelapse we use cron to call the appropriate capture script at intervals, to easily set this up running there's button 'Long Timelapse' which opens a dialogue box allowing you to create or edit the cron job for the camera tool associated with the currently selected camera config file.
+
+![Long Timelapse Dialog Box](https://imgur.com/eks1RMC)
+ 
+If you want to do more complex things such as using .sh scripts or custom capture scripts it's not recommended to use this feature but rather to use the cron tools directly.  
+
+### Timelapse with Motion
+
+Motion runs continually and can be set to record timelapse in it's configuration file. 
