@@ -69,13 +69,7 @@ This is a modular tool and the example scripts will be upgraded and added to, in
 
 ## Capture 
 
-### Triggering camera using CRON 
-
-A tool to automatically add and edit a timelapse cronjob will be added into the camera tab in a future version, hopefully at that point i'll remember to come back here and change this to explain it. 
-
-### Quick Capture Tool
-
-The prior quick capture tool is being upgraded with a much better one and will be documented here soon. 
+In the Camera tab are tools to capture either a short timelapse with a delay between frames less than a minuet or long-duration timelapse using cron.  
 
 ## Creating Modular Tools
 
