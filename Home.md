@@ -20,6 +20,8 @@ The Pigrow is an open source growbox control suite, it comprises of various tool
 
 **[Creating Timelapse](https://github.com/Pragmatismo/Pigrow/wiki/timelapse)**
 
+**[Create Graphs](https://github.com/Pragmatismo/Pigrow/wiki/graphs)**
+
 
 
 ### tools 
