@@ -2,25 +2,24 @@
 
 ##Introduction
 
-Datasucker modules are plugins for the Pigrow gardening system that allow users to import external data—either from local sources or the internet—into the Pigrow GUI. This data can then be visualized alongside Pigrow's own sensor data, enabling richer insights and comparisons. By creating custom datasucker modules, you can integrate virtually any data source into Pigrow, such as weather forecasts, environmental data, or historical records.
+Datasucker modules are plugins for the Pigrow gui that allow users to import external data, either from local sources or the internet. This data can then be visualized alongside Pigrow's own sensor data, enabling richer insights and comparisons. By creating custom datasucker modules, you can integrate virtually any data source into Pigrow, such as weather forecasts, environmental data, logs from other devices, etc.
 
-This guide will walk you through the process of creating your own datasucker module for Pigrow, explaining the necessary components and providing a template to help you get started.
-Module Requirements
+This guide will walk you through the process of creating your own datasucker module explaining the necessary components and providing a template to help you get started.
 
-A Pigrow datasucker module must be a Python file (e.g., sucker_yourmodule.py) that contains three key functions:
+## Module Requirements
+
+A Pigrow datasucker module must be a Python file using the naming format sucker_yourmodule.py that contains three key functions:
 
     read_datasucker_options()
     read_description()
     suckdata(settings_dict=None)
-
-Each function serves a specific purpose, allowing Pigrow to interact with your module effectively.
 
 1. read_datasucker_options()
 
     Purpose: Provides Pigrow with the configurable options for your datasucker module.
     Requirements:
         Returns a dictionary where each key is a setting name.
-        Values can be default values or lists of options (for dropdown menus).
+        Values can be default values or lists of options for dropdown menus.
         Special placeholders:
             "DATE$": Represents a date input.
             "DATE$NOW": Represents the current date/time.
@@ -47,7 +46,7 @@ Each function serves a specific purpose, allowing Pigrow to interact with your m
             data: A list of (datetime, value) tuples.
     Usage in Pigrow: Called when the user wants to load data, using the settings they've configured in the GUI.
 
-Template for a Datasucker Module
+##Template for a Datasucker Module
 
 Below is a template you can use to create your own datasucker module. Replace the placeholder comments and example values with your own code and logic.
 
@@ -190,20 +189,9 @@ Below is a template you can use to create your own datasucker module. Replace th
         The data variable must be a list of (datetime, value) tuples.
         Ensure that selected_key accurately describes the data retrieved.
 
-    Error Handling:
-        Use try-except blocks to catch exceptions.
-        Raise informative ValueError exceptions when user input is invalid.
-
-    Testing Your Module:
-        Test your module independently before integrating it into Pigrow.
-        Use example settings to verify that data is retrieved and formatted correctly.
-
-
-
 ## Example: Fetching Weather Data
 
 Here's a brief example of a datasucker module that fetches weather data from a hypothetical API:
-
 
 import requests
 from datetime import datetime
