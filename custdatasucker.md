@@ -1,6 +1,6 @@
-#Creating Datasucker Modules for Pigrow
+# Creating Datasucker Modules for Pigrow
 
-##Introduction
+## Introduction
 
 Datasucker modules are plugins for the Pigrow gui that allow users to import external data, either from local sources or the internet. This data can then be visualized alongside Pigrow's own sensor data, enabling richer insights and comparisons. By creating custom datasucker modules, you can integrate virtually any data source into Pigrow, such as weather forecasts, environmental data, logs from other devices, etc.
 
@@ -46,7 +46,7 @@ A Pigrow datasucker module must be a Python file using the naming format sucker_
             data: A list of (datetime, value) tuples.
     Usage in Pigrow: Called when the user wants to load data, using the settings they've configured in the GUI.
 
-##Template for a Datasucker Module
+## Template for a Datasucker Module
 
 Below is a template you can use to create your own datasucker module. Replace the placeholder comments and example values with your own code and logic.
 
@@ -164,13 +164,13 @@ Below is a template you can use to create your own datasucker module. Replace th
         return selected_key, data
 
 
-##Guidelines for Implementing Your Module
+## Guidelines for Implementing Your Module
 
-###Import Necessary Libraries:
+### Import Necessary Libraries:
    
 Import any libraries your module requires, such as requests for HTTP requests or datetime for date handling.
 
-###Define Configurable Options:
+### Define Configurable Options:
 
 In read_datasucker_options(), specify all settings users can configure.
 
@@ -178,20 +178,20 @@ Use appropriate default values and placeholders.
 
 For dropdown menus, provide a list where the first item is the default selection.
 
-###Provide a Clear Description:
+### Provide a Clear Description:
 
 In read_description(), include essential information about your data source and any requirements.
 
 Mention if users need to obtain API keys or adhere to specific licensing terms.
 
-###Implement Data Retrieval Logic:
+### Implement Data Retrieval Logic:
 
-  In suckdata(settings_dict), write the code to fetch and process the data.
-  Validate user inputs and handle errors gracefully.
-  Ensure dates are correctly parsed and compared.
-  Include any necessary authentication in your requests.
+In suckdata(settings_dict), write the code to fetch and process the data.
+Validate user inputs and handle errors gracefully.
+Ensure dates are correctly parsed and compared.
+Include any necessary authentication in your requests.
 
-###Return Data in the Correct Format:
+### Return Data in the Correct Format:
 
   The data variable must be a list of (datetime, value) tuples.
   Ensure that selected_key accurately describes the data retrieved.
