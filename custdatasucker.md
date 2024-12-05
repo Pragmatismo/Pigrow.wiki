@@ -193,73 +193,74 @@ Below is a template you can use to create your own datasucker module. Replace th
 
 Here's a brief example of a datasucker module that fetches weather data from a hypothetical API:
 
-import requests
-from datetime import datetime
 
-def read_datasucker_options():
-    return {
-        "api_key": "",
-        "location": "New York",
-        "start_date": "DATE$",
-        "end_date": "DATE$NOW",
-        "parameter": [
-            "Temperature",
-            "Humidity",
-            "Wind Speed"
-        ],
-    }
-
-def read_description():
-    return (
-        "This module retrieves historical weather data from the Example Weather API. "
-        "You can select parameters like Temperature, Humidity, and Wind Speed. "
-        "An API key is required, which can be obtained for free from https://exampleweatherapi.com."
-    )
-
-def suckdata(settings_dict=None):
-    if settings_dict is None:
-        settings_dict = read_datasucker_options()
-
-    api_key = settings_dict.get("api_key")
-    location = settings_dict.get("location")
-    start_date = settings_dict.get("start_date")
-    end_date = settings_dict.get("end_date")
-    parameter = settings_dict.get("parameter")
-
-    if not api_key:
-        raise ValueError("API key is required.")
-
-    # Validate and process dates
-    try:
-        start_dt = datetime.strptime(start_date, "%Y-%m-%d %H:%M")
-        end_dt = datetime.strptime(end_date, "%Y-%m-%d %H:%M")
-    except ValueError:
-        raise ValueError("Date format should be 'YYYY-MM-DD HH:MM'.")
-
-    # Construct API request
-    api_endpoint = "https://api.exampleweatherapi.com/data"
-    params = {
-        "apikey": api_key,
-        "location": location,
-        "start": start_dt.isoformat(),
-        "end": end_dt.isoformat(),
-        "parameter": parameter.lower(),
-    }
-
-    response = requests.get(api_endpoint, params=params)
-    response.raise_for_status()
-
-    # Process data
-    api_data = response.json()
-    data = []
-    for record in api_data.get("data", []):
-        date_time = datetime.fromisoformat(record.get("timestamp"))
-        value = record.get(parameter.lower())
-        if date_time and value is not None:
-            data.append((date_time, value))
-
-    if not data:
-        raise ValueError("No data found.")
-
-    selected_key = parameter
-    return selected_key, data
+        import requests
+        from datetime import datetime
+        
+        def read_datasucker_options():
+            return {
+                "api_key": "",
+                "location": "New York",
+                "start_date": "DATE$",
+                "end_date": "DATE$NOW",
+                "parameter": [
+                    "Temperature",
+                    "Humidity",
+                    "Wind Speed"
+                ],
+            }
+        
+        def read_description():
+            return (
+                "This module retrieves historical weather data from the Example Weather API. "
+                "You can select parameters like Temperature, Humidity, and Wind Speed. "
+                "An API key is required, which can be obtained for free from https://exampleweatherapi.com."
+            )
+        
+        def suckdata(settings_dict=None):
+            if settings_dict is None:
+                settings_dict = read_datasucker_options()
+        
+            api_key = settings_dict.get("api_key")
+            location = settings_dict.get("location")
+            start_date = settings_dict.get("start_date")
+            end_date = settings_dict.get("end_date")
+            parameter = settings_dict.get("parameter")
+        
+            if not api_key:
+                raise ValueError("API key is required.")
+        
+            # Validate and process dates
+            try:
+                start_dt = datetime.strptime(start_date, "%Y-%m-%d %H:%M")
+                end_dt = datetime.strptime(end_date, "%Y-%m-%d %H:%M")
+            except ValueError:
+                raise ValueError("Date format should be 'YYYY-MM-DD HH:MM'.")
+        
+            # Construct API request
+            api_endpoint = "https://api.exampleweatherapi.com/data"
+            params = {
+                "apikey": api_key,
+                "location": location,
+                "start": start_dt.isoformat(),
+                "end": end_dt.isoformat(),
+                "parameter": parameter.lower(),
+            }
+        
+            response = requests.get(api_endpoint, params=params)
+            response.raise_for_status()
+        
+            # Process data
+            api_data = response.json()
+            data = []
+            for record in api_data.get("data", []):
+                date_time = datetime.fromisoformat(record.get("timestamp"))
+                value = record.get(parameter.lower())
+                if date_time and value is not None:
+                    data.append((date_time, value))
+        
+            if not data:
+                raise ValueError("No data found.")
+        
+            selected_key = parameter
+            return selected_key, data
