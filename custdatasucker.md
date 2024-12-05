@@ -166,25 +166,33 @@ Below is a template you can use to create your own datasucker module. Replace th
 
 ##Guidelines for Implementing Your Module
 
-Import Necessary Libraries:
-   Import any libraries your module requires, such as requests for HTTP requests or datetime for date handling.
+###Import Necessary Libraries:
+   
+Import any libraries your module requires, such as requests for HTTP requests or datetime for date handling.
 
-Define Configurable Options:
-  In read_datasucker_options(), specify all settings users can configure.
-  Use appropriate default values and placeholders.
-  For dropdown menus, provide a list where the first item is the default selection.
+###Define Configurable Options:
 
-Provide a Clear Description:
-  In read_description(), include essential information about your data source and any requirements.
-  Mention if users need to obtain API keys or adhere to specific licensing terms.
+In read_datasucker_options(), specify all settings users can configure.
 
-Implement Data Retrieval Logic:
+Use appropriate default values and placeholders.
+
+For dropdown menus, provide a list where the first item is the default selection.
+
+###Provide a Clear Description:
+
+In read_description(), include essential information about your data source and any requirements.
+
+Mention if users need to obtain API keys or adhere to specific licensing terms.
+
+###Implement Data Retrieval Logic:
+
   In suckdata(settings_dict), write the code to fetch and process the data.
   Validate user inputs and handle errors gracefully.
   Ensure dates are correctly parsed and compared.
   Include any necessary authentication in your requests.
 
-Return Data in the Correct Format:
+###Return Data in the Correct Format:
+
   The data variable must be a list of (datetime, value) tuples.
   Ensure that selected_key accurately describes the data retrieved.
 
