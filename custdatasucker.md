@@ -1,4 +1,5 @@
 #Creating Datasucker Modules for Pigrow
+
 ##Introduction
 
 Datasucker modules are plugins for the Pigrow gardening system that allow users to import external data—either from local sources or the internet—into the Pigrow GUI. This data can then be visualized alongside Pigrow's own sensor data, enabling richer insights and comparisons. By creating custom datasucker modules, you can integrate virtually any data source into Pigrow, such as weather forecasts, environmental data, or historical records.
@@ -49,6 +50,7 @@ Each function serves a specific purpose, allowing Pigrow to interact with your m
 Template for a Datasucker Module
 
 Below is a template you can use to create your own datasucker module. Replace the placeholder comments and example values with your own code and logic.
+
 
 `import requests  # Import any required libraries`
 `from datetime import datetime`
@@ -165,7 +167,7 @@ Below is a template you can use to create your own datasucker module. Replace th
 
 
 
-Guidelines for Implementing Your Module
+##Guidelines for Implementing Your Module
 
     Import Necessary Libraries:
         Import any libraries your module requires, such as requests for HTTP requests or datetime for date handling.
@@ -197,9 +199,12 @@ Guidelines for Implementing Your Module
         Test your module independently before integrating it into Pigrow.
         Use example settings to verify that data is retrieved and formatted correctly.
 
-Example: Fetching Weather Data
+
+
+## Example: Fetching Weather Data
 
 Here's a brief example of a datasucker module that fetches weather data from a hypothetical API:
+
 
 import requests
 from datetime import datetime
@@ -271,12 +276,3 @@ def suckdata(settings_dict=None):
 
     selected_key = parameter
     return selected_key, data
-
-Final Tips
-
-    Documentation: Comment your code to explain complex logic or important details.
-    Licensing and Terms: Ensure you comply with the data source's licensing terms and usage policies.
-    User Guidance: Provide helpful error messages to guide users in correcting any issues.
-    Modularity: Keep your code modular to facilitate testing and maintenance.
-
-By following this guide and using the provided template, you can create custom datasucker modules to enhance your Pigrow experience and tailor it to your specific data needs. Happy coding!
