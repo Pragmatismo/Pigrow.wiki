@@ -1,10 +1,10 @@
-#Datawall
+# Datawall
 
 Define a composite “infographic” that combines text, images, raw data, and graphs into a single output (typically one image) to display on a screen or webpage.
 
 There are two key elements to a datawall, the 'preset' and 'module' the preset loads all the required data into a package then hands it to the module, these two tasks are handled separately rather having the module itself request the information to allow situations where small changes in the data sources are made (for example switching from a bme sensor to an si71 for temperature readings) or where multiple options for the same layout are required (switching between displaying the prior week or months data for example). 
 
-##Datawall Presets
+## Datawall Presets
 
 Datawall presets are simple text files (located in the ./datawall_presets/ folder) that allow you to mix several types of content into one cohesive output. In a datawall preset, each line defines an action. For example, a typical preset file might contain:
 
