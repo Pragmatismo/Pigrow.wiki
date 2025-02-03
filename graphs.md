@@ -6,6 +6,8 @@ Tools for loading and visualizing data in a graph.
 
 **[Create Custom Datasucker Modules](https://github.com/Pragmatismo/Pigrow/wiki/custdatasucker)**
 
+**[Read Caps Json](https://github.com/Pragmatismo/Pigrow/wiki/readcapsjson)**
+
 **[Using Graph Preset Files](https://github.com/Pragmatismo/Pigrow/wiki/graphpreset)**
 
 
