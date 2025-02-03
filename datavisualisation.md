@@ -18,23 +18,24 @@ Take data read from the logs and use it to create various types of graphs which 
 
 [list of graph modules](https://github.com/Pragmatismo/Pigrow/wiki/graphlist) 
 
-[Graph / Log Presets](https://github.com/Pragmatismo/Pigrow/wiki/graph_presets)
+[obsolete info retained for old gui - Graph / Log Presets](https://github.com/Pragmatismo/Pigrow/wiki/graph_presets)
 
 [Graph Module Function](https://github.com/Pragmatismo/Pigrow/wiki/graphmodules)
 
 ### Datawalls
 
-These are .png images constructed with the output of datawalls and graph modules or through their own processing of logs to create a visual display of important information in an easy to view display. 
+These are images constructed with the output of info modules and graph modules or through their own processing of logs to create a visual display of important information in an easy to view display. 
 
 Datawalls are made using two components, the datawall preset which contains the settings used to load log files, create graphs, and read info modules. This information is then handed to the datawall module which is a python script that performs any required calculations, data processing or other tasks then constructs an image placing all the elements into position - typically this uses the PIL image module but any method is acceptable as long as it creates an image file with the supplied name.
 
 This image file can then be uploaded or displayed wherever is appropriate.  
 
-[Datawall Presets](https://github.com/Pragmatismo/Pigrow/wiki/datawall_presets) 
+[obsolete info retained for old gui - Datawall Presets](https://github.com/Pragmatismo/Pigrow/wiki/datawall_presets) 
 
-[Datawall Modules](https://github.com/Pragmatismo/Pigrow/wiki/datawall_modules)
+[obsolete info retained for old gui - Datawall Modules](https://github.com/Pragmatismo/Pigrow/wiki/datawall_modules)
 
-[Making A Datawall on the Pi](https://github.com/Pragmatismo/Pigrow/wiki/datawall_pi)
+[obsolete info retained for old gui - Making A Datawall on the Pi](https://github.com/Pragmatismo/Pigrow/wiki/datawall_pi)
+
 
 ### Self hosting a webpage on the pi 
 
