@@ -1,3 +1,5 @@
+THIS IS OBSOLETE INFORMATION NOW THE GRAPH PRESET SYSTEM IS UPDATED IN THE NEW GUI, DISREGARD AND USE THE NEWER BETTER SYSTEM.
+
 # Graph Presets 
 
 The Graph Presets (soon to be renamed log presets) allow you to save the data extraction settings which are used when loading information from sensor or system logs allowing you to set how the log is read, what time range to show, and how it's labelled.  
