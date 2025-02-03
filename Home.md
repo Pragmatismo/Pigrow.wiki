@@ -22,6 +22,8 @@ The Pigrow is an open source growbox control suite, it comprises of various tool
 
 **[Create Graphs](https://github.com/Pragmatismo/Pigrow/wiki/graphs)**
 
+**[Create Datawalls](https://github.com/Pragmatismo/Pigrow/wiki/datawalls)**
+
 
 
 ### tools 
