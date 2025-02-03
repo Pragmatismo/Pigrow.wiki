@@ -1,3 +1,6 @@
+ THIS DATA IS NOW OBSOLETE WITH THE NEW IMPROVED DATAWALL IN THE NEW GUI, IF YOU STUMBLE ON IT THEN DISREGARD AND LOOK AT THE NEW ONE
+
+
 # Datawall Presets 
 
 The datawall preset is a key=value text file containing a list of operations and settings, it's able to read info modules and create graphs with the output bundled for the info module. 
