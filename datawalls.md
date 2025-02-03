@@ -27,7 +27,7 @@ Each option is interpreted as follows:
     log_preset:
     Tells Pigrow to load the dataset(s) defined in a graph preset (from the corresponding JSON file) without creating a graph. This allows you to use the raw data later (for example, to display tabular data or perform further analysis). The dataset is stored under the “data” key in the data package.
 
-##Data Package Sent to the Datawall Module
+## Data Package Sent to the Datawall Module
 
 Once a datawall preset is loaded, Pigrow builds a data package that is passed on to a datawall module. A datawall module is a Python script that receives the data package and generates a composite “datawall” image (or output file). The data package is a dictionary with the following keys:
 
