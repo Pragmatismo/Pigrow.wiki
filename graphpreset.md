@@ -1,8 +1,8 @@
 Pigrow includes a powerful system for preconfiguring the creation of graphs and datawalls via “presets.” These presets let you easily re-create visualizations and dashboards by simply selecting a preset name. Two main types of presets are available:
 
-    Graph Presets – Define how sensor data (or other datasets) is processed and displayed in a graph.
+Graph Presets – Define how sensor data (or other datasets) is processed and displayed in a graph.
 
-    Datawall Presets – Define a composite “infographic” that combines text, images, raw data, and graphs into a single output (typically one image) to display on a screen or webpage. When these include graphs or log data they will load it from a graph preset. 
+Datawall Presets – Define a composite “infographic” that combines text, images, raw data, and graphs into a single output (typically one image) to display on a screen or webpage. When these include graphs or log data they will load it from a graph preset. 
 
 The easiest and best way of making a graph preset is to design the graph in the graphs tab then press 'save' beside the preset dropdown, it will ask for a name and then you'll be able to use this in recreating the graph in the future or making datawall presets.
 
